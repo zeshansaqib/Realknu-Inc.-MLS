@@ -1,39 +1,42 @@
-# Realknu-Inc.-MLS Real Estate Platform (USA)
+# Realknu – Enterprise Real Estate Platform
 
-## Overview
-Realknu App Instantly Connects Buyers, Sellers & Renters with Live, On-Call Real Estate Agents Ready To Help With Any Property Anywhere Anytime.
-Realknu is a large-scale real estate web platform serving 100,000+ property listings
-with advanced search, map-based filtering, and MLS integration for US markets.
+[realknu.com](https://realknu.com/)
 
-## My Role
-Senior Full Stack Web Developer (Remote – USA)
+## 🌐 Project Overview
+Realknu is a large-scale real estate platform serving 100,000+ property listings
+with advanced search, interactive maps, and MLS integration for the US market.
 
-- Led frontend migration to Angular
-- Designed RESTful APIs and backend modules
+## 👨‍💻 My Role
+Senior Full Stack Developer (Angular + CodeIgniter + Python)
+
+- Migrated frontend to Angular for SPA + SSR
+- Designed and implemented RESTful APIs
 - Integrated MLS and third-party services
-- Optimized MySQL performance and system scalability
+- Optimized MySQL database queries and performance
 - Mentored junior developers and led Agile sprints
 
-## Tech Stack
-- Frontend: Angular, TypeScript, HTML5, CSS3
-- Backend: CodeIgniter, Python
-- Database: MySQL
-- APIs: REST, MLS, Third-party APIs
-- Cloud: AWS (EC2, S3)
-- Tools: Git, Postman, Swagger
+## 🛠 Tech Stack
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![CodeIgniter](https://img.shields.io/badge/CodeIgniter-EF4223?style=flat-square&logo=codeigniter&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
 
-## Key Features
-- Advanced property search & filters
-- Interactive maps with markers and polygons
+## 🚀 Key Features
+- Advanced property search and filters
+- Interactive maps with markers & polygons
 - Real-time MLS data synchronization
-- SEO-optimized Angular SSR pages
-- Secure admin dashboard & role-based access
+- SEO-friendly Angular SSR pages
+- Admin dashboard with role-based access
 
-## Performance & Scale
+## 📈 Performance Highlights
 - Reduced API response time by 35%
 - Supports 100,000+ active listings
-- Thousands of daily active users
+- Thousands of daily users
 
-## Code Availability
-🔒 Source code is private due to NDA  
-📩 Architecture walkthrough or private demo available on request
+## 🗂 Architecture & Screenshots
+*Add architecture diagrams, flowcharts, or UI screenshots here*
+
+## 🔒 Code Availability
+Source code is private due to NDA.  
+Private walkthrough or demo available on request.
