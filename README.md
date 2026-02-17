@@ -1,6 +1,7 @@
 # Realknu-Inc.-MLS Real Estate Platform (USA)
 
 ## Overview
+Realknu App Instantly Connects Buyers, Sellers & Renters with Live, On-Call Real Estate Agents Ready To Help With Any Property Anywhere Anytime.
 Realknu is a large-scale real estate web platform serving 100,000+ property listings
 with advanced search, map-based filtering, and MLS integration for US markets.
 
